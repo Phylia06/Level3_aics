@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/bootstrap.min.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='fontawesome/css/all.min.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/templatemo-style.css') }}">
+</head>
+<body class="bg-light" style="height: 100vh">
+    <div 
+        style="display: flex; flex-direction: row; height: 100%; width: 100%; gap: 32px; padding: 16px"
+        class="justify-content-center align-items-center"
+    >
+        <div 
+            style="display: flex; flex-direction: column; height: 50%; width: 50%; gap: 32px; padding: 16px"
+            class="justify-content-center align-items-center"
+        >
+            <h1>Login</h1>
+            <form method="POST" 
+                class="bg-white d-flex align-items-center justify-content-center" 
+                style="flex-direction: column; border-radius: 8px; padding: 16px; width: 100%"
+            >
+                {{ form.hidden_tag() }}
+        
+                <div class="d-flex form-group align-items-center justify-content-center" style="flex-direction: column;">
+                    {{ form.email.label(class="form-label") }} 
+                    {{ form.email(class='form-control') }}
+                </div>
+        
+                <div class="d-flex form-group align-items-center justify-content-center" style="flex-direction: column;">
+                    {{ form.password.label(class="form-label") }} 
+                    {{ form.password(class='form-control') }}
+                </div>
+                
+                <div class="d-flex form-group align-items-center justify-content-center" style="flex-direction: column;">
+                    {{ form.submit(class="btn btn-primary") }}
+                </div>
+
+                <div>
+                    Don't have an account? <a href="/signup">Create one</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    </div>
+  </div>
+    </form>
+</body>
+</html>
